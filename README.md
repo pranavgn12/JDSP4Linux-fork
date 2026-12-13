@@ -490,6 +490,8 @@ This project is licensed under [GPLv3](LICENSE).
 
 The project makes use of [Papirus icons](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) licensed under [GPLv3](LICENSE).
 
+
+i did merge some pull request just to know
 ```
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
 INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. 
